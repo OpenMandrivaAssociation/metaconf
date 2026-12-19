@@ -1,6 +1,6 @@
 Name: metaconf
 Version: 1.3.1
-Release: 12
+Release: 13
 License: GPL
 Group: System/Configuration/Other
 Summary: Maintains multiple configurations in the same machine
@@ -23,7 +23,7 @@ the user knows how to configure the softwares properly.
 
 %prep
 %setup -q 
-%patch0 -p0
+%patch 0 -p0
 
 %build
 python setup.py build
